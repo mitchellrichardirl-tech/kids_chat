@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Kids Chat</h1>
+      <button id="reset-btn" title="Start a new conversation">New Chat</button>
+    </header>
+    <main id="messages"></main>
+    <form id="chat-form" class="input-area">
+      <input
+        type="text"
+        id="message-input"
+        placeholder="Type a message…"
+        autocomplete="off"
+        autofocus
+      />
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+  </div>
+  <script src="chat.js"></script>
+</body>
+</html>
